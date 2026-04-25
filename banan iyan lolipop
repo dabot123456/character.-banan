@@ -1,0 +1,9 @@
+string = input("please enter your own word: ")
+char = input("please put in your own character: ")
+i = 0
+count = 0
+while(i < len(string)):
+if(string[1] == char):
+count = count + 1
+
+print("the total number times", char, " has occured = " , count)
